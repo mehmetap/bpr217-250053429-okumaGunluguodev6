@@ -1,4 +1,4 @@
-package okumagunlugu;
+package okumagunlugu.model;
 
 public class Kitap {
     private final String kitapKodu;

@@ -1,4 +1,6 @@
-package okumagunlugu;
+package okumagunlugu.servis;
+
+import okumagunlugu.model.*;
 
 import java.time.LocalDate;
 import java.util.ArrayList;

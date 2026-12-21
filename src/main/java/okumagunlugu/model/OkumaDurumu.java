@@ -1,4 +1,4 @@
-package okumagunlugu;
+package okumagunlugu.model;
 
 public enum OkumaDurumu {
     OKUNACAK,

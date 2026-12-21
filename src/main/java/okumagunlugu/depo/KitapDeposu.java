@@ -1,4 +1,6 @@
-package okumagunlugu;
+package okumagunlugu.depo;
+
+import okumagunlugu.model.*;
 
 import java.io.IOException;
 import java.util.List;
