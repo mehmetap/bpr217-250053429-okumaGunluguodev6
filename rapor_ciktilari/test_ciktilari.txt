@@ -1,0 +1,24 @@
+kitaplar.csv 5. satır atlandı: Bozuk kitap satırı: 7 alan bekleniyor.
+kitaplar.csv 6. satır atlandı: Bozuk kitap satırı: Sayfa sayısı sayı değil.
+kitaplar.csv: 4 satır yüklendi, 2 satır atlandı.
+oturumlar.csv: 0 satır yüklendi, 0 satır atlandı.
+[ARAYÜZ UYARISI] 2 bozuk satır atlandı.
+[TABLO] Başlangıçtaki kitaplar
+[TABLO] KT-001 | Kürk Mantolu Madonna | Sabahattin Ali | Roman | 160 | BITTI | 5
+[TABLO] KT-002 | Kozmos | Carl Sagan | Bilim | 396 | OKUNUYOR | —
+[TABLO] KT-003 | Nutuk | Mustafa Kemal Atatürk | Tarih | 600 | OKUNACAK | —
+[TABLO] KT-006 | Atomik Alışkanlıklar | James Clear | Kişisel Gelişim | 320 | OKUNACAK | —
+[DURUM ÇUBUĞU] Toplam kitap 4     •     Biten 1     •     Okunan sayfa 0     •     Görünen 4
+[FİLTRE] SAGAN + 300 sayfadan uzunlar -> Kozmos
+[OTURUM] KT-009, 10 sayfa -> OKUNUYOR
+[OTURUM] KT-009, 15 sayfa -> BITTI, puan=4
+[DURUM ÇUBUĞU] Toplam kitap 5     •     Biten 2     •     Okunan sayfa 25     •     Görünen 5
+[ARAYÜZ UYARISI] Bu kitap kodu zaten kullanılıyor.
+[ARAYÜZ UYARISI] Yalnızca bitmiş kitaplara puan verilebilir.
+[ARAYÜZ UYARISI] Önce tablodan bir kitap seçin.
+[ARAYÜZ UYARISI] Kitaplar ve oturumlar kaydedildi.
+[KAYDEDİLEN KİTAP] KT-009;Deneme;Yazar;ROMAN;25;BITTI;4
+[KAYDEDİLEN OTURUM] kitapKodu;tarih;okunanSayfa
+[KAYDEDİLEN OTURUM] KT-009;2026-12-21;10
+[KAYDEDİLEN OTURUM] KT-009;2026-12-21;15
+[TEST] Tamamlandı
