@@ -1,4 +1,6 @@
 #!/bin/sh
+# Bu proje Mehmetcan Sütsatan - github.com/mehmetap tarafından hazırlanmıştır.
+# Bu Maven Wrapper dosyasının Apache lisansı aşağıdadır.
 # ----------------------------------------------------------------------------
 # Licensed to the Apache Software Foundation (ASF) under one
 # or more contributor license agreements.  See the NOTICE file

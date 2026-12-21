@@ -1,4 +1,5 @@
 @echo off
+REM Hazırlayan Mehmetcan Sütsatan - github.com/mehmetap
 setlocal
 cd /d "%~dp0"
 echo Okuma Gunlugu baslatiliyor.

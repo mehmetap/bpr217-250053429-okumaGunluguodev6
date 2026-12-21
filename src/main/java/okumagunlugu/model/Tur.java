@@ -1,3 +1,4 @@
+// Hazırlayan Mehmetcan Sütsatan - github.com/mehmetap
 package okumagunlugu.model;
 
 public enum Tur {
