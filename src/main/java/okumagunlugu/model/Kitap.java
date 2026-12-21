@@ -88,7 +88,7 @@ public class Kitap {
         return puan;
     }
 
-    void durumDegistir(OkumaDurumu yeniDurum) {
+    public void durumDegistir(OkumaDurumu yeniDurum) {
         if (yeniDurum == null) {
             throw new IllegalArgumentException("Okuma durumu boş olamaz.");
         }
@@ -98,7 +98,7 @@ public class Kitap {
         durum = yeniDurum;
     }
 
-    void puanDegistir(int yeniPuan) {
+    public void puanDegistir(int yeniPuan) {
         puaniDogrula(yeniPuan, durum);
         puan = yeniPuan;
     }

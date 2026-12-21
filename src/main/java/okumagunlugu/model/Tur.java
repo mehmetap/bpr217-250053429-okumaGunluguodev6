@@ -16,5 +16,9 @@ public enum Tur {
     public String getGorunenAd() {
         return gorunenAd;
     }
-}
 
+    @Override
+    public String toString() {
+        return gorunenAd;
+    }
+}

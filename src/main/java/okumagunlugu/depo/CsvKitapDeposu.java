@@ -12,6 +12,12 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class CsvKitapDeposu implements KitapDeposu {
+    private int atlananKitap, atlananOturum;
+
+    public int getAtlananSatirSayisi() {
+        return atlananKitap + atlananOturum;
+    }
+
     private static final Path KITAPLAR_YOLU = Path.of("veri", "kitaplar.csv");
     private static final Path OTURUMLAR_YOLU = Path.of("veri", "oturumlar.csv");
     private static final String KITAPLAR_BASLIGI =
@@ -48,6 +54,7 @@ public class CsvKitapDeposu implements KitapDeposu {
         }
         System.out.println("kitaplar.csv: " + kitaplar.size() + " satır yüklendi, "
                 + atlananSatir + " satır atlandı.");
+        atlananKitap = atlananSatir;
         return kitaplar;
     }
 
@@ -81,6 +88,7 @@ public class CsvKitapDeposu implements KitapDeposu {
         }
         System.out.println("oturumlar.csv: " + oturumlar.size() + " satır yüklendi, "
                 + atlananSatir + " satır atlandı.");
+        atlananOturum = atlananSatir;
         return oturumlar;
     }
 
@@ -88,6 +96,10 @@ public class CsvKitapDeposu implements KitapDeposu {
         Path klasor = yol.getParent();
         if (klasor != null) {
             Files.createDirectories(klasor);
+        }
+        Path yedek = yol.resolveSibling(yol.getFileName() + ".bak");
+        if (Files.exists(yol) && Files.notExists(yedek)) {
+            Files.copy(yol, yedek);
         }
         try (BufferedWriter yazici = Files.newBufferedWriter(yol, StandardCharsets.UTF_8)) {
             yazici.write(baslik);
